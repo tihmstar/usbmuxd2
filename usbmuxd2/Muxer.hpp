@@ -15,6 +15,7 @@
 #include <plist/plist.h>
 
 #include <set>
+#include <vector>
 
 class ClientManager;
 class USBDeviceManager;
