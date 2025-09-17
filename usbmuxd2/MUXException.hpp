@@ -19,7 +19,14 @@ public:
 
 #pragma mark custom catch exceptions
 class MUXException_client_disconnected : public MUXException{
-    using MUXException::MUXException;
+public:
+    MUXException_client_disconnected(const char *commit_count_str,
+                                     const char *commit_sha_str,
+                                     int line,
+                                     const char *filename,
+                                     const char *fmt,
+                                     ...)
+    :MUXException(commit_count_str, commit_sha_str, line, filename, fmt) {};
 };
 
 };
