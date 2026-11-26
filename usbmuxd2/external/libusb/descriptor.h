@@ -8,7 +8,7 @@
 #ifndef descriptor_h
 #define descriptor_h
 
-#include <libusb-1.0/libusb.h>
+#include <libusb.h>
 
 #ifdef __cplusplus
 extern "C"{
